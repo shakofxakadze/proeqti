@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.AssemblyInfo.cs
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\bin\Debug\net8.0\ATMConsoleApp.exe
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\bin\Debug\net8.0\ATMConsoleApp.deps.json
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\bin\Debug\net8.0\ATMConsoleApp.runtimeconfig.json
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\bin\Debug\net8.0\ATMConsoleApp.dll
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\bin\Debug\net8.0\ATMConsoleApp.pdb
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.dll
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\refint\ATMConsoleApp.dll
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.pdb
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ATMConsoleApp.genruntimeconfig.cache
+C:\Users\User\source\repos\ATMConsoleApp\ATMConsoleApp\obj\Debug\net8.0\ref\ATMConsoleApp.dll

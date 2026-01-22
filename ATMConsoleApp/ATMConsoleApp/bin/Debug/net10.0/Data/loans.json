@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "f6cc7f2d-8a80-4c2b-940e-248491f4bed4",
+    "Username": "1",
+    "Amount": 10000,
+    "Status": "Pending",
+    "RequestedAt": "2026-01-05T17:39:25.8704673+04:00",
+    "DecidedBy": null,
+    "DecidedAt": null
+  },
+  {
+    "Id": "2a4dd8de-208c-430e-b057-29bb6c9b0886",
+    "Username": "1",
+    "Amount": 100000,
+    "Status": "Pending",
+    "RequestedAt": "2026-01-05T17:39:40.551101+04:00",
+    "DecidedBy": null,
+    "DecidedAt": null
+  },
+  {
+    "Id": "3b06ce99-e566-49bd-8589-870e113e067b",
+    "Username": "1",
+    "Amount": 5,
+    "Status": "Pending",
+    "RequestedAt": "2026-01-05T17:39:54.1957149+04:00",
+    "DecidedBy": null,
+    "DecidedAt": null
+  },
+  {
+    "Id": "cfef039c-aa19-42c8-91bc-a88e0fdb4a7a",
+    "Username": "1",
+    "Amount": 1,
+    "Status": "Pending",
+    "RequestedAt": "2026-01-05T17:39:58.8469839+04:00",
+    "DecidedBy": null,
+    "DecidedAt": null
+  },
+  {
+    "Id": "0df46dfe-8adb-4440-9b04-9492fbe6634e",
+    "Username": "1",
+    "Amount": 4,
+    "Status": "Pending",
+    "RequestedAt": "2026-01-05T17:40:06.3031484+04:00",
+    "DecidedBy": null,
+    "DecidedAt": null
+  }
+]

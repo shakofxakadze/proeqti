@@ -1,0 +1,34 @@
+[
+  {
+    "Id": "cabccb60-7130-42bc-baeb-eb84cbd38050",
+    "Username": "admin",
+    "PinHash": "9AF15B336E6A9619928537DF30B2E6A2376569FCF9D7E773ECCEDE65606529A0",
+    "Balance": 0,
+    "Role": "Admin",
+    "CreatedAt": "2026-01-05T17:37:51.3035954+04:00"
+  },
+  {
+    "Id": "424e73cc-a437-40e9-9d54-c2012f7ea5d9",
+    "Username": "1",
+    "PinHash": "0FFE1ABD1A08215353C233D6E009613E95EEC4253832A761AF28FF37AC5A150C",
+    "Balance": 11111,
+    "Role": "User",
+    "CreatedAt": "2026-01-05T17:38:01.8084708+04:00"
+  },
+  {
+    "Id": "0702bc09-964e-44fe-a56e-217c26f06a4a",
+    "Username": "1111",
+    "PinHash": "0FFE1ABD1A08215353C233D6E009613E95EEC4253832A761AF28FF37AC5A150C",
+    "Balance": 1111,
+    "Role": "User",
+    "CreatedAt": "2026-01-05T17:38:51.8421273+04:00"
+  },
+  {
+    "Id": "6e7b54e1-789a-40e3-be87-6573ab3c2037",
+    "Username": "1213",
+    "PinHash": "3C1D9213F8765A2A3628D1C7721FA46D60F0601845AD1892374E6D32EE270BE1",
+    "Balance": 1231,
+    "Role": "User",
+    "CreatedAt": "2026-01-05T17:46:05.6975412+04:00"
+  }
+]
